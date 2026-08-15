@@ -11,8 +11,8 @@ const atlasReading = [
   {
     title: { en: "Landscape", zh: "地景" },
     copy: {
-      en: "Cliff, forest, lake, island, and shaded field each leave a different trace.",
-      zh: "懸崖、森林、湖泊、島嶼與蔽蔭田地，各自留下不同的痕跡。"
+      en: "Cliff, forest, lake, mountain, and river valley each leave a different trace.",
+      zh: "懸崖、森林、湖泊、山地與河谷，各自留下不同的痕跡。"
     }
   },
   {
@@ -45,8 +45,8 @@ export default function TeaAtlasPage() {
         chapterZh="第六章 / 茶之地圖"
         title="Tea Atlas"
         chinese="茶之地圖"
-        copy="A living map of mountain, mist, altitude, processing, and ritual. The leaf remembers where it came from."
-        copyZh="一幅關於山、霧、海拔、製茶工序與儀式的活地圖。茶葉記得它從何而來。"
+        copy="A living map of China's mountains, mist, craft, and ritual. The leaf remembers where it came from."
+        copyZh="一幅關於中國山川、雲霧、製茶工藝與儀式的活地圖。茶葉記得它從何而來。"
         image="chazen-shanshui-chapter-2.jpg"
         imageAlt="A misted mountain and water landscape evoking the origins of Chinese tea."
       />
@@ -54,8 +54,8 @@ export default function TeaAtlasPage() {
       <section className="section bg-paper">
         <div className="container">
           <MotionReveal className="max-w-3xl">
-            <p className="museum-label">{t("Interactive Origin Map", "互動產地地圖")}</p>
-            <h2 className="display-title mt-5 text-5xl leading-none text-ink md:text-7xl">
+            <p className="museum-label">{t("Chinese Tea Origin Map", "中國名茶產地圖")}</p>
+            <h2 className="display-title mt-5 text-balance text-5xl leading-none text-ink md:text-7xl">
               {t("Terroir is a cultural memory.", "風土，是一種文化記憶。")}
             </h2>
           </MotionReveal>
@@ -69,7 +69,7 @@ export default function TeaAtlasPage() {
         <div className="container grid gap-10 lg:grid-cols-[0.95fr_1.05fr]">
           <MotionReveal>
             <p className="museum-label">{t("How to Read the Map", "如何閱讀這幅地圖")}</p>
-            <h2 className="display-title mt-5 text-5xl leading-none text-ink md:text-7xl">
+            <h2 className="display-title mt-5 text-balance text-5xl leading-none text-ink md:text-7xl">
               {t("Altitude changes the breath of tea.", "海拔改變了茶的呼吸。")}
             </h2>
           </MotionReveal>
@@ -78,7 +78,7 @@ export default function TeaAtlasPage() {
               {atlasReading.map((item) => (
                 <article key={item.title.en} className={styles.atlasReadingItem}>
                   <p>{t(item.title.en, item.title.zh)}</p>
-                  <p>{t(item.copy.en, item.copy.zh)}</p>
+                  <p className="text-pretty">{t(item.copy.en, item.copy.zh)}</p>
                 </article>
               ))}
             </div>
